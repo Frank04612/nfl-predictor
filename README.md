@@ -1,0 +1,1 @@
+This project is a personal roadmap that I made with claude. It focuses on teaching me everything need to learn Machine Learning, even the math. At the end, there should be a prediction model that should predict the conclusions of the NFL games starting from 2027.
